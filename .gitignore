@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# Environment / secrets
+.env
+*.env
+
+# Data & reports (auto-generated)
+data/*.json
+data/*.csv
+data/*.log
+reports/*.html
+
+# Windows
+*.bat
+Thumbs.db
